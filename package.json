@@ -1,0 +1,29 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "CAMSA Dev Team",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/file-saver": "^2.0.1",
+    "gulp": "^4.0.2",
+    "merge-stream": "^1.0.1"
+  },
+  "dependencies": {
+    "azure": "^2.2.1-preview",
+    "azure-storage": "^2.10.3",
+    "bower": "^1.8.8",
+    "date-time-picker": "^0.5.3",
+    "datetimepicker": "^0.1.39",
+    "jquery-datetimepicker": "^2.5.21",
+    "moment": "^2.24.0",
+    "mongoose": "^5.9.5",
+    "survey-jquery": "^1.1.24",
+    "upgrade": "^1.1.0",
+    "xlsx": "^0.12.13"
+  }
+}

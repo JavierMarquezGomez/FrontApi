@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<!--[if IE 8]> <html lang="en" class="ie8 no-js"> <![endif]-->
+<!--[if IE 9]> <html lang="en" class="ie9 no-js"> <![endif]-->
+<!--[if !IE]><!-->
+<html lang="en">
+<!--<![endif]-->
+<!-- BEGIN HEAD -->
+<meta charset="utf-8" />
+<title>ROLES - GSI Connect</title>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta content="width=device-width, initial-scale=1" name="viewport" />
+<meta content="GSI portal para manejo de prenominas" name="description" />
+<meta content="Ing. Itzamná Zúñiga / Ing. Rodrigo Adauto" name="author" />
+<meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests"> 
+<!-- BEGIN GLOBAL MANDATORY STYLES -->
+    <link href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,600,700&subset=all" rel="stylesheet" type="text/css"/>
+    <link href="./assets/global/css/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/global/css/simple-line-icons/css/simple-line-icons.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/global/css/bootstrap/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/global/css/sweetalert2.min.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/global/css/animate.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/global/css/bootstrap-toggle.css" rel="stylesheet" type="text/css">
+    <link href="./assets/global/css/dataTables/css/jquery.dataTables.min.css" rel="stylesheet" type="text/css" />
+    <!-- END GlOBAL MANDATORY STYLES -->
+
+    <!-- BEGIN THEME GLOBAL STYLES -->
+    <link href="./assets/global/css/components-rounded.min.css" rel="stylesheet" id="style_components" type="text/css" />
+    <link href="./assets/global/css/plugins.min.css" rel="stylesheet" type="text/css" />
+    <!-- END THEME GLOBAL STYLES -->
+
+    <!-- BEGIN THEME LAYOUT STYLES -->
+    <link href="./assets/global/css/layout.css" rel="stylesheet" type="text/css" />
+    <link href="./assets/global/css/themes/purple-plum.min.css" rel="stylesheet" type="text/css" id="style_color" />
+    <link href="./assets/global/css/custom.css" rel="stylesheet" type="text/css" />    
+    <link href="./assets/global/css/jquery-nice-select/nice-select.css" rel="stylesheet" type="text/css">
+
+<!-- END THEME LAYOUT STYLES -->
+
+<link rel="shortcut icon" href="favicon.ico" />
+<!-- END HEAD -->
+
+<body class="page-container-bg-solid">
+    <div class="page-wrapper">
+        <div class="page-wrapper-row">
+            <div class="page-wrapper-top">
+                <!-- BEGIN HEADER -->
+                <div class="page-header">
+                    <!-- BEGIN HEADER TOP -->
+                    <div class="page-header-top">
+                        <div class="container">
+                            <!-- BEGIN LOGO -->
+                            <div class="page-logo" style="width:85px !important;">
+                                <a href="usuario.html">
+                                    <img src="./assets/global/img/sapito.png" alt="logo" style="height:75px; width:75px;">
+                                </a>
+                            </div>
+                            <div class="page-logo">
+                                <a href="usuario.html">
+                                    <img src="./assets/global/img/logo-sapito.png" alt="logo" style="width:255px; height:75px;">
+                                </a>
+                            </div>
+                            <!-- END LOGO -->
+                            <!-- BEGIN RESPONSIVE MENU TOGGLER -->
+                            <a href="javascript:;" class="menu-toggler"></a>
+                            <!-- END RESPONSIVE MENU TOGGLER -->
+                            <!-- BEGIN TOP NAVIGATION MENU -->
+                            <div class="top-menu">
+                                <ul class="nav navbar-nav pull-right">
+                                    <li class="droddown dropdown-separator">
+                                        <span class="separator"></span>
+                                    </li>
+                                    <!-- BEGIN USER LOGIN DROPDOWN -->
+                                    <li class="dropdown dropdown-user dropdown-dark">
+                                        <a href="javascript:;" class="dropdown-toggle" data-toggle="dropdown" data-hover="dropdown" data-close-others="true">
+                                            <!--<img alt="" class="img-circle" src="./assets/layouts/layout3/img/avatar.png">-->
+                                            <span class="username bold font-blue">UNKOWN</span>
+                                        </a>
+                                    </li>
+                                    <!-- END USER LOGIN DROPDOWN -->
+                                    <li class="droddown dropdown-separator">
+                                        <span class="separator"></span>
+                                    </li>
+                                    <!-- BEGIN QUICK SIDEBAR TOGGLER -->
+                                    <li id="logout" class="dropdown dropdown-extended quick-sidebar-toggler" onclick="logOut()">
+                                        <span class="sr-only">Toggle Quick Sidebar</span>
+                                        <span class="font-red-thunderbird">Salir</span>
+                                        <i class="icon-logout font-red-thunderbird"></i>
+                                    </li>
+                                    <!-- END QUICK SIDEBAR TOGGLER -->
+                                    <li class="droddown dropdown-separator">
+                                        <span class="separator"></span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <!-- END TOP NAVIGATION MENU -->
+                        </div>
+                    </div>
+                    <!-- END HEADER TOP -->
+                    <!-- BEGIN HEADER MENU -->
+                    <div class="page-header-menu">
+                        <div class="container">
+                            <!-- BEGIN MEGA MENU -->
+                            <div id="siteNavbar" class="hor-menu hor-menu-light">
+                                <ul class="nav navbar-nav">
+                                    
+                                </ul>
+                            </div>
+                            <!-- END MEGA MENU -->
+                        </div>
+                    </div>
+                    <!-- END HEADER MENU -->
+                </div>
+                <!-- END HEADER -->
+            </div>
+        </div>
+        <div class="page-wrapper-row full-height">
+            <div class="page-wrapper-middle">
+                <!-- BEGIN CONTAINER -->
+                <div class="page-container">
+                    <!-- BEGIN CONTENT -->
+                    <div class="page-content-wrapper">
+                        <div class="page-head">
+                            <div class="container">
+                                <div class="page-title">
+                                    <h1>Roles</h1>
+                                </div>
+                                <br>
+                            </div>
+                        </div>                        
+                        <div class="page-content">
+                            <div class="container">
+                                <div class="portlet light">
+                                    <div class="portlet-body">
+                                        
+                                        <div class="portlet light"> 
+
+                                            <div class="row">
+                                                <div class="col-md-4"> 
+                                                    <label for="cuerpoMensaje" class="control-label">No. Empleado:</label>
+                                                    <input type="text" name="inputNoEmpleado" id="inputNoEmpleado" class="form-control" required> 
+                                                    <br>
+                                                    <button class="btn btn-info pull-right" onclick="searchEmpleado()">Buscar</button>                                                                                                   
+                                                    <!-- <button type="button" class="btn default btn-lg" onclick="searchEmpleado()" style="border:none;background:none" ><img src="assets/global/img/search-icon.png"></button> -->
+                                                </div>                                               
+                                            </div>
+                                            <hr>
+                                            <div id="rolContent" hidden>
+                                                <div class="row">
+                                                    <div class="form-group col-md-4">
+                                                        <label>No. Empleado</label>
+                                                        <div class="input-group input-icon right">
+                                                            <span class="input-group-addon">
+                                                                <i class="fa fa-barcode font-blue"></i>
+                                                            </span>
+                                                            <input id="noempleado" class="input-error form-control">
+                                                        </div>
+                                                    </div>                             
+                                                    <div class="form-group col-md-4">
+                                                        <label>Nombre</label>
+                                                        <div class="input-group input-icon right">
+                                                            <span class="input-group-addon">
+                                                                <i class="fa fa-user font-blue"></i>
+                                                            </span>
+                                                            <input id="nombreempleado" class="input-error form-control">
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group col-md-4">
+                                                        <label>Rol Asignado</label>
+                                                        <div class="box">
+                                                            <select id="srol" class="form-control" onChange="showTable(this)">
+                                                                <option id="none"               value="Ninguno">Ninguno</option>
+                                                                <option id="sadministrador"     value="Administrador">Administrador</option>
+                                                                <option id="sadministradorgsi"  value="AdministradorGSI">Administrador GSI</option>
+                                                                <option id="sgerente"           value="Gerente">Director</option>
+                                                                <option id="ssupervisor"        value="Supervisor">Encargado nómina</option>
+                                                                <option id="ssupervisorb"       value="SupervisorB">Incidencias sin Asignar</option>
+                                                                <option id="sbuzon"             value="Buzon">Encargado buzón</option>
+                                                            </select>
+                                                        </div>
+                                                    </div> 
+                                                </div>   
+                                            </div>
+
+                                            <div id="supervisorContent" hidden>
+                                                <div class="row" >
+                                                    <div class="form-group col-md-4">
+                                                        <label>Empresa</label>
+                                                        <div class="box">
+                                                            <select id="empresas" class="form-control" onchange="getSucursales(); isAssigned();">
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="form-group col-md-4">
+                                                        <label>Sucursal</label>
+                                                        <div class="box">
+                                                            <select id="sucursales" class="form-control" onchange="isAssigned()">
+                                                            </select>                                                            
+                                                        </div>                                                        
+                                                    </div>
+                                                    <br>
+                                                    <div class="form-group col-md-2">                                                        
+                                                        <button class="btn btn-success" onclick="addSucursal()">Agregar Sucursal</button> 
+                                                        <img id="semaforo" height="32" width="32" alt="" hidden>
+                                                    </div>  
+                                                    <div class="form-group col-md-2">                                                        
+                                                        <button class="btn btn-success" onclick="addEstabilizador()">Estabilizadores</button> 
+                                                    </div>                                         
+                                                </div>  
+                                                
+                                                <!-- INICIO SUCURSALES -->
+                                                <hr>
+                                                <div class="row">
+                                                    <div class="col-md-12">
+                                                            <div class="row">
+                                                            <div class="col-md-8 col-md-offset-2">
+                                                                <h4 id="sucTableTitle" class="bold">Sucursales asociadas a: </h4>
+                                                            </div>
+                                                        </div>
+                                                        <div class="row">
+                                                            <div class="col-md-8 col-md-offset-2">
+                                                                <table id="tableSucursales" class="table table-hover table-bordered">
+                                                                    <thead>
+                                                                        <tr>
+                                                                            <th>id</th>
+                                                                            <th>Numero de Empleado</th>
+                                                                            <th>Nombre de Empleado</th>
+                                                                            <th>Empresa</th>
+                                                                            <th>Sucursal</th>
+                                                                            <th>ClaveSucursal</th>
+                                                                            <th></th>
+                                                                        </tr>
+                                                                    </thead>
+                                                                    <tbody>
+                                                                        
+                                                                    </tbody>
+                                                                </table>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                        <!-- FIN HISTORIAL -->
+                                            </div>
+                        
+                                            <input id="brol" hidden>
+                                                <br/>
+                                                <br/>
+                                                <br/>
+                                            <div id="footer" class="modal-footer" hidden>
+                                                <a href="javascript:;" class="btn default btn-lg red-thunderbird" onclick="update()"> Finalizar </a>                            
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- END CONTENT -->
+                    </div>
+                    <!-- END CONTAINER -->
+                </div>
+            </div>
+        </div>        
+    </div>
+    <!-- BEGIN CORE PLUGINS -->
+    <script src="./assets/global/plugins/jquery.min.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/bootstrap.min.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/js.cookie.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/jquery.slimscroll.min.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/jquery.blockUI.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/sweetalert2.min.js" type="text/javascript"></script>        
+    <script src="./assets/global/plugins/toastr.min.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/bootstrap-toggle.min.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/jquery.nice-select.min.js" type="text/javascript"></script>
+    <script src="./assets/global/plugins/datatables/jquery.dataTables.min.js" type="text/javascript"></script>
+    <!-- END CORE PLUGINS -->
+    
+    <!-- BEGIN THEME GLOBAL SCRIPTS -->
+    <script src="./assets/global/scripts/app.min.js" type="text/javascript"></script>
+    <!-- END THEME GLOBAL SCRIPTS -->
+
+    <!-- BEGIN LAYOUT SCRIPTS -->
+    <script src="./assets/global/scripts/helpers.js" type="text/javascript"></script>
+    <script src="./assets/global/scripts/logged-user.js" type="text/javascript"></script>
+    <script src="./assets/global/scripts/navbar.js" type="text/javascript"></script>
+    <script src="./assets/global/scripts/config.js" type="text/javascript"></script>
+    <script src="./assets/global/scripts/roles.js" type="text/javascript"></script>
+    <!-- END LAYOUT SCRIPTS -->
+</body>
+</html>
+

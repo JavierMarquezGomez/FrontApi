@@ -1,0 +1,28 @@
+#readme
+README.md
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules
+jspm_packages
+bower_components
+node_modules
+
+#trash
+._*
+
+#gulp
+
+#vscode
+.vscode
+
+#icloud
+.icloud
+
+.DS_Store
+assets/.DS_Store
+assets/global/scripts/config.js

@@ -1,0 +1,84 @@
+/* here you can put your own css to customize and override the theme */
+#wrapper
+{
+ text-align:center;
+ margin:0 auto;
+ padding:0px;
+ width:500px;
+}
+
+#output_image_cumple
+{
+ max-width:300px;
+}
+/* 
+table#tableMensajes td
+{
+    table-layout: fixed;
+    width: 180px;
+} */
+
+/* Container holding the image and the text */
+.containerpreview {
+    position: relative;
+}
+
+.preview {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    color: white;
+    padding-left: 0px;
+    padding-right: 0px;
+    transform: translate(-41%, -20%); /*translate(x, y)*/
+}
+
+.previewmodal {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    color: white;
+    padding-left: 0px;
+    padding-right: 0px;
+    transform: translate(-19%, -31%); /*translate(x, y)*/
+}
+
+.text-block {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    max-width: 195px;
+    width: 195px;
+    background-color: black;
+    opacity: 0.8;
+    filter: alpha(opacity=50); /* For IE8 and earlier */
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    transform: translate(-5%, -10%); /*translate(x, y)*/
+}
+
+.preview_fel {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    color: white;
+    padding-left: 0px;
+    padding-right: 0px;
+    transform: translate(-40%, -20%); /*translate(x, y)*/
+}
+
+.text_block_fel {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    max-width: 195px;
+    width: 195px;
+    background-color: black;
+    opacity: 0.8;
+    filter: alpha(opacity=50); /* For IE8 and earlier */
+    color: white;
+    padding-left: 0px;
+    padding-right: 0px;
+    transform: translate(-2%, -10%); /*translate(x, y)*/
+}
